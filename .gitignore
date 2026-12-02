@@ -1,0 +1,21 @@
+# LaTeX build artefacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.lof
+*.lot
+*.toc
+*.out
+*.run.xml
+*.synctex.gz
+*.xdv
+*.lol
+*.gnuploterrors
+*-gnuplottex-fig*
+_minted*/
+main.pdf
+.DS_Store

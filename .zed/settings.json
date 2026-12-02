@@ -1,0 +1,22 @@
+// Project settings for Zed: build the thesis with latexmk on every save.
+// latexmk reads ../.latexmkrc (main.tex, pdflatex -shell-escape, biber).
+{
+  "lsp": {
+    "texlab": {
+      "settings": {
+        "texlab": {
+          "rootDirectory": ".",
+          "build": {
+            "executable": "/Library/TeX/texbin/latexmk",
+            "args": [],
+            "onSave": true
+          },
+          "chktex": {
+            "onOpenAndSave": false,
+            "onEdit": false
+          }
+        }
+      }
+    }
+  }
+}

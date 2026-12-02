@@ -1,0 +1,24 @@
+\documentclass[12pt, a4paper, twoside, openright]{book}
+\usepackage{style}
+
+\begin{document}
+
+\frontmatter
+\import{frontmatter/}{titlepage}
+\import{frontmatter/}{abstract}
+\tableofcontents
+\listoffigures
+\listoftables
+
+\mainmatter
+\import{chapters/}{introduction}
+
+\import{chapters/ch1/}{ch1}
+
+\import{chapters/}{conclusions}
+
+\backmatter
+contents
+\printbibliography[heading=bibintoc]
+
+\end{document}
