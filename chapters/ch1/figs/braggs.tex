@@ -1,0 +1,32 @@
+% Bragg curves of a 30 MeV proton in CsI(Tl), PVT and liquid argon.
+% Data: braggs_{csi,pvt,lar}.dat (depth in mm, dE/dx in MeV/mm).
+% Colours (csic, plasticc, vuvc): style.sty
+%
+% Curves computed with the Bethe formula (PDG), without shell corrections;
+% material constants from the PDG:
+%   PVT  Z/A = 0.5416, I = 64.7 eV,  rho = 1.023 g/cm^3
+%   LAr  Z/A = 0.4506, I = 188 eV,   rho = 1.396 g/cm^3
+%   CsI  Z/A = 0.4157, I = 553.1 eV, rho = 4.51 g/cm^3
+% Range straggling included as a Gaussian smearing with sigma = 1.2% of R.
+% Resulting CSDA ranges: PVT 8.63 mm, LAr 9.17 mm, CsI 3.93 mm.
+% TODO: compare with NIST PSTAR for the final version.
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.82\textwidth, height=6cm,
+  xmin=0, xmax=10, ymin=0, ymax=28,
+  axis lines=left, axis line style={gray!60}, tick style={gray!60},
+  tick label style={font=\footnotesize}, label style={font=\small},
+  xlabel={Depth (\unit{\mm})}, ylabel={$dE/dx$ (\unit{\MeV\per\mm})},
+  legend style={draw=none, fill=none, font=\footnotesize,
+                at={(0.98,0.98)}, anchor=north east},
+  legend cell align=left,
+  every axis plot/.append style={line width=1.4pt},
+]
+  \addplot[csic]     table {\currdir figs/braggs_csi.dat};
+  \addlegendentry{CsI(Tl), $R \simeq \qty{3.9}{\mm}$}
+  \addplot[plasticc] table {\currdir figs/braggs_pvt.dat};
+  \addlegendentry{Plastic (PVT), $R \simeq \qty{8.6}{\mm}$}
+  \addplot[vuvc]     table {\currdir figs/braggs_lar.dat};
+  \addlegendentry{Liquid argon, $R \simeq \qty{9.2}{\mm}$}
+\end{axis}
+\end{tikzpicture}%

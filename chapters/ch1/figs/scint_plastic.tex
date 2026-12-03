@@ -1,0 +1,28 @@
+% Scintillation mechanism in an organic plastic scintillator.
+% Styles and colours (arr, lev, vib, slow, lbl, emit, plasticc): style.sty
+% TODO: check ~2 ns and 425 nm against the EJ-200/BC-408 datasheet.
+\begin{tikzpicture}[x=0.78cm, y=1cm]
+  % levels
+  \draw[lev] (0,0) -- (4.6,0);
+  \foreach \y in {0.3,0.6} \draw[vib] (0,\y) -- (2.6,\y);
+  \draw[lev] (0,3.2) -- (2.6,3.2);
+  \foreach \y in {3.5,3.8} \draw[vib] (0,\y) -- (2.6,\y);
+  \draw[lev] (3.3,2.2) -- (4.6,2.2);
+  \node[left, font=\small]  at (0,0)     {$S_0$};
+  \node[left, font=\small]  at (0,3.2)   {$S_1$};
+  \node[right, font=\small] at (4.6,2.2) {$T_1$};
+  % excitation
+  \draw[arr] (0.5,0) -- (0.5,3.8)
+     node[lbl, pos=0.45, rotate=90, above] {excitation};
+  % prompt fluorescence: ends on a vibrational level of S0 (Stokes shift)
+  \draw[arr, plasticc, line width=1.4pt] (1.7,3.2) -- (1.7,0.6)
+     node[lbl, pos=0.7, right, plasticc] {fluorescence\\$\approx\qty{2}{\nano\second}$};
+  % slow path: intersystem crossing to T1, then T1+T1 annihilation
+  % repopulates S1 (delayed fluorescence, same spectrum as the fast one)
+  \draw[slow] (2.6,3.2) to[bend left=25] (3.6,2.2);
+  \draw[slow] (4.1,2.2) to[bend right=50]
+     node[lbl, pos=0.35, right, gray] {$T_1{+}T_1$\\slow} (2.75,3.8);
+  % emitted light
+  \node[emit, fill=plasticc, anchor=north] at (2.3,-0.45)
+     {$\gamma$\, $\approx\qty{425}{\nano\metre}$ (visible)};
+\end{tikzpicture}%

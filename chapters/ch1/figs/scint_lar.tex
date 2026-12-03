@@ -1,0 +1,18 @@
+% Scintillation mechanism in liquid argon.
+% Styles and colours (arr, state, lbl, emit, vuvc): style.sty
+% TODO: check ~6 ns (Hitachi1983: 7 ns), ~1.6 us and 128 nm against the LAr references.
+\begin{tikzpicture}[x=1cm, y=1cm]
+  \node[state] (exc) at (-1.05,3.5) {Ar$^*$};
+  \node[state] (ion) at ( 1.05,3.5) {Ar$^+$ + e$^-$};
+  \node[state] (exm) at ( 0,  1.9) {Ar$_2^*$};
+  \node[emit, fill=vuvc] (ph) at (0,-0.75)
+     {$\gamma$\, $\approx\qty{128}{\nano\metre}$ (VUV)};
+  % formation of the excimer
+  \draw[arr] (exc) -- node[lbl, left, pos=0.4] {+Ar} (exm);
+  \draw[arr] (ion) -- node[lbl, right, pos=0.4] {recomb.} (exm);
+  % de-excitation: singlet (fast) and triplet (slow)
+  \draw[arr, vuvc, line width=1.4pt] (exm) to[bend right=35]
+     node[lbl, left, vuvc] {singlet\\$\approx\qty{6}{\nano\second}$} (ph);
+  \draw[arr, vuvc, dashed] (exm) to[bend left=35]
+     node[lbl, right, vuvc] {triplet\\$\approx\qty{1.6}{\micro\second}$} (ph);
+\end{tikzpicture}%

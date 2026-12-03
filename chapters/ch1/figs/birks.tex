@@ -1,0 +1,24 @@
+% Energy loss and quenched light along the track of a 30 MeV proton in PVT.
+% Data: braggs_pvt.dat (depth in mm, dE/dx in MeV/mm), see braggs.tex.
+% Light from Birks' law with S = 1 (light in MeVee/mm) and
+% kB = 0.155 mm/MeV, measured for BC-408 (Poschl et al. 2021).
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.82\textwidth, height=6cm,
+  xmin=0, xmax=10, ymin=0, ymax=14,
+  axis lines=left, axis line style={gray!60}, tick style={gray!60},
+  tick label style={font=\footnotesize}, label style={font=\small},
+  xlabel={Depth (\unit{\mm})},
+  ylabel={$dE/dx$ (MeV/mm), $dL/dx$ (MeVee/mm)},
+  legend style={draw=none, fill=none, font=\footnotesize,
+                at={(0.02,0.98)}, anchor=north west},
+  legend cell align=left,
+  every axis plot/.append style={line width=1.4pt},
+]
+  \addplot[plasticc, dashed] table {\currdir figs/braggs_pvt.dat};
+  \addlegendentry{Deposited energy, $dE/dx$}
+  \addplot[plasticc] table[y expr={\thisrow{dEdx}/(1+0.155*\thisrow{dEdx})}]
+    {\currdir figs/braggs_pvt.dat};
+  \addlegendentry{Scintillation light, $dL/dx$ ($k_B = \qty{0.155}{\mm/\MeV}$)}
+\end{axis}
+\end{tikzpicture}%
