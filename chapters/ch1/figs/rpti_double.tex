@@ -1,0 +1,32 @@
+% Double n-p scattering with unknown source position (schematic, not to
+% scale). The line joining the two vertices V1, V2 gives the direction of
+% the neutron between the collisions; theta_2 is the angle between it and
+% the second proton track:
+%   E_n^(2) = E_p^(2) / cos^2(theta_2),  E_n^(1) = E_p^(1) + E_n^(2),
+%   p_n^(1) = p_p^(1) + p_n^(2)  (momentum conservation at V1).
+% Angles drawn: incident 0 deg, p1 at 40 deg, n2 at -50 deg (90 deg from
+% p1), p2 at -20 deg (theta_2 = 30 deg), n3 at -110 deg (90 deg from p2).
+% Styles and colours (arr, lbl, plasticc): style.sty
+\begin{tikzpicture}[
+    ntr/.style = {arr, dashed, gray!70!black},
+    prt/.style = {arr, plasticc, line width=1.6pt},
+  ]
+  % vertices
+  \coordinate (V1) at (1,0);
+  \coordinate (V2) at ($(V1)+(-50:2.4)$);
+  % incident neutron (direction to be reconstructed)
+  \draw[ntr] (-1.2,0) -- (V1)
+    node[lbl, pos=0.35, above] {$n$, $E_n^{(1)}$\\(unknown)};
+  % first scattering
+  \draw[prt] (V1) -- ++(40:1.4) node[lbl, right, plasticc] {$p_1$, $E_p^{(1)}$};
+  \draw[ntr] (V1) -- (V2) node[lbl, pos=0.45, right] {$n'$, $E_n^{(2)}$};
+  % second scattering
+  \draw[gray!50, densely dotted] (V2) -- ++(-50:1.3);
+  \draw[prt] (V2) -- ++(-20:1.3) node[lbl, right, plasticc] {$p_2$, $E_p^{(2)}$};
+  \draw[ntr] (V2) -- ++(-110:1.1) node[lbl, left] {$n''$};
+  \fill (V1) circle (1.5pt) node[lbl, above left] {$V_1$};
+  \fill (V2) circle (1.5pt) node[lbl, left=2pt] {$V_2$};
+  % angle theta_2 between n' direction and p2
+  \draw (V2) ++(-50:0.75) arc[start angle=-50, end angle=-20, radius=0.75];
+  \node[font=\small] at ($(V2)+(-35:1.05)$) {$\theta_2$};
+\end{tikzpicture}%

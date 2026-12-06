@@ -5,23 +5,22 @@
 \subsection{Scintillation light production}
 \label{sec:scintillation}
 
-A scintillator is an absorbing material that has the property of converting a 
-fraction of the energy deposited by ionizing radiation into light. A charged 
-particle passing through the material continuously interacts with the 
-electrons of the medium, causing atomic excitation or ionization. Neutral 
-particles, instead, must first produce secondary charged particles, which 
-then transfer their energy to the medium in the same way as primary charged 
-particles. 
+A scintillator is an absorbing material that has the property of converting a
+fraction of the energy deposited by ionising radiation into light. A charged
+particle passing through the material continuously interacts with the electrons
+of the medium, causing atomic excitation or ionisation. Neutral particles,
+instead, must first produce secondary charged particles, which then transfer
+their energy to the medium in the same way as primary charged particles.
 
-After excitation, the material returns to its ground state emitting light
-with, in general, two components: a \textit{fast} one, from a direct
-radiative transition, and a \textit{slow} one, in which the de-excitation
-passes through metastable states or, in crystals, charge traps, so that the
-light is emitted with a delay. The characteristic times and the relative
-weight of the two components depend strongly on the material and, in many
-media, on the ionisation density of the particle; they are discussed below
-for each class of scintillators \cite{Birks1964, Knoll2010}. Depending on the 
-microscopic mechanism, scintillating materials can be classified in:
+After excitation, the material returns to its ground state emitting light with,
+in general, two components: a \textit{fast} one, from a direct radiative
+transition, and a \textit{slow} one, in which the de-excitation passes through
+metastable states or, in crystals, charge traps, so that the light is emitted
+with a delay. The characteristic times and the relative weight of the two
+components depend strongly on the material and, in many media, on the
+ionisation density of the particle; they are discussed below for each class of
+scintillators \cite{Birks1964, Knoll2010}. Depending on the microscopic
+mechanism, scintillating materials can be classified in:
 
 \begin{figure}[!hb]
   \centering
@@ -67,103 +66,99 @@ microscopic mechanism, scintillating materials can be classified in:
 \begin{itemize}
   \item \textbf{organic scintillators} (plastic, liquid or crystal), in which
   the light emission is a molecular process and depends on the $\pi$-electron
-  levels in aromatic molecules. The fast component is the
-  \textit{fluorescence} from the first excited singlet state $S_1$: since it
-  ends in the vibrational levels of the ground state, the emitted photons
-  have a lower energy than the excitation ones, so the material is
-  transparent to its own light. The slow component is \textit{delayed
-  fluorescence}: two molecules in the triplet state $T_1$ annihilate,
-  repopulating $S_1$, which then emits with the same spectrum. The direct
-  transition $T_1 \to S_0$, \textit{phosphorescence}, is much slower and
-  negligible. In \autoref{fig:scint_plastic} we see an example of the
-  scintillation process in a PVT-based plastic scintillator, in which
-  wavelength-shifting dopants move the emission to the blue, with a decay
-  time of a few~ns~\cite{Birks1964, Knoll2010};
-  
-  \item \textbf{inorganic scintillators} (crystals such as NaI(Tl) and 
-  CsI(Tl)), in which the emission depends on the band structure of the 
-  lattice. In doped crystals the electrons and holes produced by the 
-  radiation are captured by activator centers whose energy levels lie in the 
-  forbidden band; these emit photons with an energy lower than the gap, to 
-  which the crystal is transparent. In \autoref{fig:scint_csi} we see an 
-  example of the scintillation process in an inorganic scintillator, CsI(Tl),
-  whose emission has a fast component below one microsecond and a slow one
-  of a few microseconds, with a ratio that depends on the particle
-  \cite{Parlog2002b, Acosta2013}.
-  Intrinsic scintillators also exist, such as BGO and BaF$_2$, in which the
-  emission does not require a dopant. The decay times range from below one
-  nanosecond (the fast component of BaF$_2$) to a few microseconds, and the
-  light from the ultraviolet to the visible range
-  \cite{Lecoq2020, Knoll2010};
-  
-  \item \textbf{noble gases and liquids} (argon, xenon), in which the light 
-  is emitted by the de-excitation of \textit{excimers}, dimers such as 
-  Ar$_2^*$ that are bound only in the excited state. Since the ground state 
-  of the dimer is repulsive, the emitted photons cannot be reabsorbed by 
-  isolated atoms and the medium is transparent to its own light. In 
-  \autoref{fig:scint_lar} we see an example of the scintillation process in 
-  a noble liquid, liquid argon. The emission is in the vacuum ultraviolet 
-  (about 128~nm for argon \cite{Heindl2010} and 175~nm for xenon) and has
-  a fast singlet component, of a few nanoseconds, and a slow triplet
-  component, which in argon is about $1.6~\si{\micro\second}$
-  \cite{Hitachi1983}.
+  levels in aromatic molecules. The fast component is the \textit{fluorescence}
+  from the first excited singlet state $S_1$: since it ends in the vibrational
+  levels of the ground state, the emitted photons have a lower energy than the
+  excitation ones, so the material is transparent to its own light. The slow
+  component is \textit{delayed fluorescence}: two molecules in the triplet
+  state $T_1$ annihilate, repopulating $S_1$, which then emits with the same
+  spectrum. The direct transition $T_1 \to S_0$, \textit{phosphorescence}, is
+  much slower and negligible. In \autoref{fig:scint_plastic} we see an example
+  of the scintillation process in a PVT-based plastic scintillator, in which
+  wavelength-shifting dopants move the emission to the blue, with a decay time
+  of a few~ns~\cite{Birks1964, Knoll2010};
+
+  \item \textbf{inorganic scintillators} (crystals such as NaI(Tl) and
+  CsI(Tl)), in which the emission depends on the band structure of the lattice.
+  In doped crystals the electrons and holes produced by the radiation are
+  captured by activator centres whose energy levels lie in the forbidden band;
+  these emit photons with an energy lower than the gap, to which the crystal is
+  transparent. In \autoref{fig:scint_csi} we see an example of the
+  scintillation process in an inorganic scintillator, CsI(Tl), whose emission
+  has a fast component below one microsecond and a slow one of a few
+  microseconds, with a ratio that depends on the particle \cite{Parlog2002b,
+  Acosta2013}. Intrinsic scintillators also exist, such as BGO and BaF$_2$, in
+  which the emission does not require a dopant. The decay times range from
+  below one nanosecond (the fast component of BaF$_2$) to a few microseconds,
+  and the light from the ultraviolet to the visible range \cite{Lecoq2020,
+  Knoll2010};
+
+  \item \textbf{noble gases and liquids} (argon, xenon), in which the light is
+  emitted by the de-excitation of \textit{excimers}, dimers such as Ar$_2^*$
+  that are bound only in the excited state. Since the ground state of the dimer
+  is repulsive, the emitted photons cannot be reabsorbed by isolated atoms and
+  the medium is transparent to its own light. In \autoref{fig:scint_lar} we see
+  an example of the scintillation process in a noble liquid, liquid argon. The
+  emission is in the vacuum ultraviolet (about 128~nm for argon
+  \cite{Heindl2010} and 175~nm for xenon) and has a fast singlet component, of
+  a few nanoseconds, and a slow triplet component, which in argon is about
+  $1.6~\si{\micro\second}$ \cite{Hitachi1983}.
 \end{itemize}
 
-The choice of scintillator material depends on the neutral particle we want to 
-detect. For example, if we want a fast neutron detector, we may need a 
+The choice of scintillator material depends on the neutral particle we want to
+detect. For example, if we want a fast neutron detector, we may need a
 hydrogen-rich organic scintillator so neutrons can interact and produce recoil
 protons. Photons can interact via the photoelectric effect, Compton scattering,
-and pair production; the high density of inorganic crystals increases the 
-probability of these interactions. For neutrinos, which have an extremely 
-low cross section, this requires huge masses of material, which are used both 
-as target and detection material \cite{pdg2026}.
+and pair production; the high density of inorganic crystals increases the
+probability of these interactions. For neutrinos, which have an extremely low
+cross section, this requires huge masses of material, which are used both as
+target and detection material \cite{pdg2026}.
 
 \subsection{Energy loss and range of charged secondaries}
 \label{sec:energy_loss}
 
-A neutral particle does not ionise the medium and therefore produces no 
-scintillation light directly: an imaging detector can only record the tracks 
-of the charged secondaries generated by its interactions with the target 
-material. The energy and momentum of the primary must therefore be inferred 
-from these tracks, by measuring for each secondary its energy, its direction, 
-including the sense of motion, and its identity. The way a charged particle 
-loses energy in the medium determines how precisely this information is encoded
-in the image.
+A neutral particle does not ionise the medium and therefore produces no
+scintillation light directly: an imaging detector can only record the tracks of
+the charged secondaries generated by its interactions with the target material.
+The energy and momentum of the primary must therefore be inferred from these
+tracks, by measuring for each secondary its energy, its direction, including
+the sense of motion, and its identity. The way a charged particle loses energy
+in the medium determines how precisely this information is encoded in the
+image.
 
-For charged secondary particles, heavier than the electron, such as recoil 
-protons in neutron scattering, or muons, pions and protons in neutrino 
-interactions. For such particles the energy loss is dominated by ionisation and
-atomic excitation, and its mean value per unit length is described by the Bethe
-formula, accurate to a few percent for $0.1 \lesssim \beta\gamma \lesssim 1000$
-\cite{Bethe1930, pdg2026}:
+For charged secondaries heavier than the electron, such as recoil protons in
+neutron scattering, or muons, pions and protons in neutrino interactions, the
+energy loss is dominated by ionisation and atomic excitation, and its mean
+value per unit length is described by the Bethe formula, accurate to a few
+percent for $0.1 \lesssim \beta\gamma \lesssim 1000$ \cite{Bethe1930, pdg2026}:
 \begin{equation}
   -\left\langle \frac{dE}{dx} \right\rangle
   = K z^2 \frac{Z}{A} \frac{\rho}{\beta^2}
   \left[ \frac{1}{2} \ln \frac{2 m_e c^2 \beta^2 \gamma^2 T_{\max}}{I^2}
-  - \beta^2 - \frac{\delta(\beta\gamma)}{2} \right],
+    - \beta^2 - \frac{\delta(\beta\gamma)}{2} \right],
   \label{eq:bethe}
 \end{equation}
 where $K = 4\pi N_A r_e^2 m_e c^2 \simeq \qty{0.307}{\MeV\,\mol^{-1}\,\cm^2}$,
 $z$ is the charge number of the particle, $Z$, $A$ and $\rho$ are the atomic
 number, the atomic mass and the density of the medium, $I$ is the mean
 excitation energy, $T_{\max}$ is the maximum energy that can be transferred to
-an electron in a single collision, and $\delta$ is the density-effect 
+an electron in a single collision, and $\delta$ is the density-effect
 correction \cite{pdg2026}. Since the energy loss depends on the charge and
 velocity of the secondary, the ionisation density provides a first signature of
 its identity; its minimum, at $\beta\gamma\approx3$--$4$, defines the
 \textit{minimum ionising particles} (MIPs).
 
-The secondaries that are far from its minimum, like a \qty{30}{\MeV} proton, 
-for instance, has $\beta\gamma\approx0.25$. In this regime the $1/\beta^2$ 
-factor in \autoref{eq:bethe} dominates, and as the particle slows down it 
-deposits more and more energy per unit length, up to a maximum close to its 
-stopping point known as the \textit{Bragg peak} \cite{Leo1994}, as shown in 
-\autoref{fig:bragg_curves} for a \qty{30}{\MeV} proton in the three media 
-considered. The track is therefore asymmetric: its low-ionisation end marks 
-the interaction vertex of the neutral particle and its high-ionisation end the
-stopping point. Moreover, since the ionisation profile depends on the charge 
+Many secondaries are far from this minimum: a \qty{30}{\MeV} proton, for
+instance, has $\beta\gamma\approx0.25$. In this regime the $1/\beta^2$ factor
+in \autoref{eq:bethe} dominates, and as the particle slows down it deposits
+more and more energy per unit length, up to a maximum close to its stopping
+point known as the \textit{Bragg peak} \cite{Leo1994}, as shown in
+\autoref{fig:bragg_curves} for a \qty{30}{\MeV} proton in the three media
+considered. The track is therefore asymmetric: its low-ionisation end marks the
+interaction vertex of the neutral particle and its high-ionisation end the
+stopping point. Moreover, since the ionisation profile depends on the charge
 and mass of the secondary, comparing it with the expected one makes it possible
-to distinguish, for example, a proton from an $\alpha$ particle or from an 
+to distinguish, for example, a proton from an $\alpha$ particle or from an
 electron \cite{Musumarra2021}.
 
 \begin{figure}[htbp]
@@ -179,8 +174,8 @@ electron \cite{Musumarra2021}.
   \label{fig:bragg_curves}
 \end{figure}
 
-Besides its identity and sense of motion, the track also encodes the energy
-of the secondary, through its length. Integrating the inverse of the stopping
+Besides its identity and sense of motion, the track also encodes the energy of
+the secondary, through its length. Integrating the inverse of the stopping
 power gives the \textit{range} in the continuous slowing-down approximation
 (CSDA) \cite{ICRU49}:
 \begin{equation}
@@ -198,30 +193,28 @@ deposited energy (\autoref{sec:quenching}), whereas the length of a fully
 contained track gives the energy of the secondary directly.
 
 The direction of the secondary, instead, is limited by multiple Coulomb
-scattering on the nuclei of the medium
-\cite{Highland1975, Lynch1991, pdg2026}. Since the deflection grows as the
-particle slows down, the initial direction is best measured on the first
-segment of the track.
+scattering on the nuclei of the medium \cite{Highland1975, Lynch1991, pdg2026}.
+Since the deflection grows as the particle slows down, the initial direction is
+best measured on the first segment of the track.
 
 \subsection{Light quenching and Birks' law}
 \label{sec:quenching}
 
-An imaging detector records scintillation light, not deposited energy, and
-the two are not proportional. The amount of light is usually expressed in
+An imaging detector records scintillation light, not deposited energy, and the
+two are not proportional. The amount of light is usually expressed in
 \textit{electron-equivalent} energy (\unit{MeVee}), that is, the energy an
-electron would need to deposit to produce the same light: for electrons,
-whose ionisation density is low, the light is proportional to the deposited
-energy, with a constant light yield $Y$ (photons per \unit{\MeV}) that
-characterises the material. For more densely ionising particles the light
-per unit of deposited energy decreases, an effect called \textit{ionisation
-quenching}. It is quantified by the \textit{quenching factor}, the ratio
-between the light produced by a particle and that produced by an electron of
-the same energy.
+electron would need to deposit to produce the same light: for electrons, whose
+ionisation density is low, the light is proportional to the deposited energy,
+with a constant light yield $Y$ (photons per \unit{\MeV}) that characterises
+the material. For more densely ionising particles the light per unit of
+deposited energy decreases, an effect called \textit{ionisation quenching}. It
+is quantified by the \textit{quenching factor}, the ratio between the light
+produced by a particle and that produced by an electron of the same energy.
 
 In organic scintillators the excited molecules along a dense track interact
-with each other before emitting, and part of the energy is dissipated
-without light. Assuming that the density of these quenching centres is
-proportional to $dE/dx$, Birks obtained \cite{Birks1964}
+with each other before emitting, and part of the energy is dissipated without
+light. Assuming that the density of these quenching centres is proportional to
+$dE/dx$, Birks obtained \cite{Birks1964}
 \begin{equation}
   \frac{dL}{dx} = \frac{S \, dE/dx}{1 + k_B \, dE/dx},
   \label{eq:birks}
@@ -249,77 +242,245 @@ heavier ions, for which it is much smaller than one \cite{Tretyak2010}.
   \label{fig:birks}
 \end{figure}
 
-The effect on a track is shown in \autoref{fig:birks} for the
-\qty{30}{\MeV} proton of \autoref{fig:bragg_curves} in PVT. For a MIP
-($dE/dx \approx \qty{0.2}{\MeV/\mm}$) the correction is of a few percent,
-but along the proton track the light per unit energy decreases from about
-77\% at the entrance to about one third at the Bragg peak. The light profile
-recorded by an imaging detector is therefore a flattened version of the
-Bragg curve: the asymmetry between the two ends of the track, which gives
-its sense of motion, is still present but reduced, and the total light
-underestimates the deposited energy by an amount that depends on the
-particle. This is why the range (\autoref{eq:range}) is a more reliable
-estimator of the energy than the total light, and why short, heavily
-ionising tracks may produce too little light to be reconstructed at all.
+The effect on a track is shown in \autoref{fig:birks} for the \qty{30}{\MeV}
+proton of \autoref{fig:bragg_curves} in PVT. For a MIP ($dE/dx \approx
+\qty{0.2}{\MeV/\mm}$) the correction is of a few percent, but along the proton
+track the light per unit energy decreases from about 77\% at the entrance to
+about one third at the Bragg peak. The light profile recorded by an imaging
+detector is therefore a flattened version of the Bragg curve: the asymmetry
+between the two ends of the track, which gives its sense of motion, is still
+present but reduced, and the total light underestimates the deposited energy by
+an amount that depends on the particle. This is why the range
+(\autoref{eq:range}) is a more reliable estimator of the energy than the total
+light, and why short, heavily ionising tracks may produce too little light to
+be reconstructed at all.
 
 Birks' law was derived for organic scintillators and is only an effective
-description for the other two classes. In inorganic crystals, such as
-CsI(Tl), and in noble liquids, such as liquid argon, most of the light comes
-from the recombination of electrons with holes or ions, which is more
-complete in dense tracks. The light per unit energy therefore first
-increases with $dE/dx$ and decreases only at the highest ionisation
-densities, a non-monotonic behaviour that \autoref{eq:birks} cannot
-reproduce \cite{Doke2002, Furuno2021}.
+description for the other two classes. In inorganic crystals, such as CsI(Tl),
+and in noble liquids, such as liquid argon, most of the light comes from the
+recombination of electrons with holes or ions, which is more complete in dense
+tracks. The light per unit energy therefore first increases with $dE/dx$ and
+decreases only at the highest ionisation densities, a non-monotonic behaviour
+that \autoref{eq:birks} cannot reproduce \cite{Doke2002, Furuno2021}.
 
+\section{Neutron detection using imaging techniques}
 
-% \section{Neutron detection techniques}
-% \subsection{Neutron properties and energy classification}
-% Il neutrone fu identificato da Chadwick nel 1932 proprio attraverso i suoi secondari carichi: la radiazione neutra emessa dal berillio bombardato con
-% particelle $\alpha$ metteva in moto protoni e nuclei di azoto, e le energie
-% dei rinculi risultavano compatibili solo con una particella neutra di massa
-% simile a quella del protone \cite{Chadwick1932}. È lo stesso principio su cui si basano
-% ancora oggi i rivelatori di neutroni veloci. Non avendo carica, il neutrone
-% non ionizza la materia e interagisce quasi esclusivamente con i nuclei
-% tramite la forza forte: percorre quindi distanze macroscopiche prima di
-% interagire, e diventa osservabile solo quando una reazione nucleare produce
-% particelle cariche o fotoni.
+Neutron detectors are needed in many fields, from nuclear, particle and
+astroparticle physics to radiotherapy and radiation
+safety~\cite{Musumarra2021}. In particle therapy, for instance, secondary
+neutrons can release a significant dose far from the tumour, and their flux,
+energy and angular distributions are needed to estimate the risk of late
+complications~\cite{Marafini2017}. In space, fast neutrons of solar origin
+carry information on the nuclear interactions in the solar corona, but their
+measurement is limited by high backgrounds~\cite{Mitchell2021}. In all these
+cases both the energy and the direction of the neutron are required, and
+measuring them event by event is the goal of the imaging technique discussed in
+this section.
+% TODO: add the limits of the classical methods (time of flight, unfolding of
+% the response of liquid scintillators) -- source still to be found and verified.
 
-% Il tipo di reazione dominante dipende fortemente dall'energia del neutrone,
-% che viene quindi usata per classificarlo. La distinzione principale è tra
-% neutroni \textit{lenti}, al di sotto di
-% circa 0.5~eV, e neutroni \textit{veloci} \cite{Knoll2010}. Tra i neutroni
-% lenti, quelli in equilibrio termico con il mezzo sono detti
-% \textit{termici}, con energia più probabile $kT \simeq 0.025$~eV a
-% temperatura ambiente; tra i veloci, le sorgenti tipiche sono la fissione,
-% con energie dell'ordine del MeV. Gli intervalli intermedi e le relative
-% denominazioni variano tra le fonti. Fino a qualche decina di MeV il neutrone
-% è non relativistico, e la sua energia è legata al tempo di volo $t$ su una
-% distanza $L$ da
-% \begin{equation}
-%   \frac{t}{L} = \sqrt{\frac{m_n}{2E}} \simeq
-%   \frac{72.3~\text{ns/m}}{\sqrt{E/\text{MeV}}},
-%   \label{eq:tof}
-% \end{equation}
-% relazione alla base delle tecniche di tempo di volo.
+\subsection{Neutron properties and energy classification}
+\label{sec:neutron_properties}
 
-% La classificazione in energia corrisponde a due strategie di rivelazione
-% opposte. Per i neutroni lenti si sfruttano reazioni di cattura con grande
-% sezione d'urto, che cresce come $1/v$ al diminuire della velocità
-% \cite{Knoll2010}; l'energia liberata dalla reazione domina però su quella
-% del neutrone, che viene quindi rivelato ma non misurato. Per i neutroni
-% veloci la sezione d'urto di cattura è piccola e la reazione principale è lo
-% scattering elastico sui nuclei leggeri, in cui il nucleo di rinculo porta
-% con sé informazione sull'energia e sulla direzione del neutrone. È questo il
-% regime in cui opera l'imaging delle tracce di rinculo, e su cui si concentrano le sezioni seguenti.
+The neutron, discovered by Chadwick in 1932~\cite{Chadwick1932}, is a neutral
+particle with a mass very close to that of the proton ($m_n c^2 \simeq
+\qty{939.6}{\MeV}$, $m_p c^2 \simeq \qty{938.3}{\MeV}$) \cite{pdg2026}. Having
+no charge, it can be imaged only through the charged secondaries it produces
+(\autoref{sec:energy_loss}). It interacts with nuclei through the short-range
+strong force, so that the interaction probability per unit length is small and
+neutrons can cross several centimetres of material without
+interacting~\cite{Knoll2010}. Its mass makes hydrogen the most effective
+target: in an elastic collision with a proton, the neutron can transfer up to
+all of its kinetic energy, which is the basis of the technique discussed in
+this section.
 
+Since the type and probability of neutron interactions depend strongly on
+energy, neutrons are classified accordingly~\cite{Knoll2010}. Neutrons below
+about \qty{0.5}{\eV} are called \textit{slow}; they include \textit{thermal}
+neutrons, in equilibrium with the medium ($kT \simeq \qty{0.025}{\eV}$ at room
+temperature). Neutrons above this energy are called \textit{fast}. In the
+energy range considered in this thesis, up to a few tens of \unit{\MeV}, the
+kinetic energy is small compared with the rest energy ($T/m_n c^2 \approx 3\%$
+at \qty{30}{\MeV}), and non-relativistic kinematics can be used; the cross
+sections of \autoref{fig:xs_neutron} extend to higher energies only to show
+their trend.
 
-% \subsection{Neutron–nucleus interaction processes}
-% \subsection{From nuclear reactions to observable signatures}
-% \subsection{Slow neutron detection}
-% \subsection{Fast neutron detection and time-of-flight}
-% \subsection{Recoil proton track imaging}
+\subsection{Neutron–nucleus interaction processes}
+\label{sec:neutron_nucleus_int}
 
-% \section{Neutrino detection techniques}
+A neutron can be detected only through a nuclear reaction that produces charged
+particles, and the reactions that are useful depend on its energy
+(\autoref{sec:neutron_properties}). Slow neutrons are detected through
+absorption reactions with a positive $Q$-value, such as
+$^{10}$B(n,$\alpha$)$^{7}$Li ($Q = \qty{2.79}{\MeV}$),
+$^{6}$Li(n,$\alpha$)$^{3}$H ($Q = \qty{4.78}{\MeV}$), $^{3}$He(n,p)$^{3}$H ($Q
+= \qty{0.764}{\MeV}$) and the fission of $^{235}$U ($Q \approx
+\qty{200}{\MeV}$), whose thermal cross sections reach hundreds to thousands of
+barns~\cite{Knoll2010}. Moreover, these cross sections decrease approximately
+as $1/v$, where $v$ is the neutron velocity, and in the fast region they are
+orders of magnitude smaller~\cite{Knoll2010}. Fast neutrons are therefore
+detected mainly through elastic scattering.
+
+In an elastic collision the total kinetic energy is conserved, and the energy
+of the recoil nucleus follows from two-body kinematics. For a target nucleus of
+mass number $A$ and a neutron of kinetic energy $E_n$, the non-relativistic
+kinematics gives the recoil energy in the laboratory frame
+\begin{equation}
+  E_R = \frac{4A}{(1+A)^2} \cos^2\theta \, E_n ,
+  \label{eq:recoil}
+\end{equation}
+where $\theta$ is the angle between the direction of the recoil nucleus and
+that of the incident neutron~\cite{Knoll2010}. For hydrogen ($A = 1$)
+\autoref{eq:recoil} reduces to
+\begin{equation}
+  E_p = E_n \cos^2\theta ,
+  \label{eq:recoil_proton}
+\end{equation}
+and the neutron can transfer all of its energy to the proton. Below about
+\qty{10}{\MeV} the n--p scattering is also nearly isotropic in the
+centre-of-mass frame, so that the recoil energy is uniformly distributed
+between $0$ and $E_n$~\cite{Knoll2010}. Hydrogen-rich materials, such as
+organic scintillators, are therefore the natural target for fast neutrons,
+since the same medium converts the neutron and produces the scintillation
+light. The elastic n--p cross section, however, decreases with energy
+(\autoref{fig:xs_neutron}) \cite{Workman2016}.
+
+In a plastic scintillator the neutron also interacts with carbon
+(\autoref{fig:xs_neutron}). Elastic scattering on $^{12}$C produces carbon
+recoils of at most 28\% of $E_n$ (\autoref{eq:recoil}), which are short and
+heavily quenched (\autoref{sec:quenching}). Above a few \unit{\MeV},
+non-elastic reactions become possible: first $^{12}$C(n,$\alpha$)$^{9}$Be, from
+about \qty{6.2}{\MeV}, and the break-up into three $\alpha$ particles,
+$^{12}$C(n,n$'$)3$\alpha$, from about \qty{7.9}{\MeV}; then, above about
+\qty{14}{\MeV}, reactions that emit protons and deuterons, such as
+$^{12}$C(n,p)$^{12}$B and $^{12}$C(n,d)$^{11}$B~\cite{Shibata2002}. The
+$\alpha$ channels were measured at \qty{14}{\MeV}~\cite{Haight1984, Kneff1986},
+and at \qty{96}{\MeV} light ions of all species are
+emitted~\cite{Tippawan2009}. Above about \qty{18}{\MeV} the non-elastic cross
+section of carbon, per nucleus, exceeds the elastic n--p one, and at
+\qty{100}{\MeV} it is about three times larger \cite{Workman2016, Watanabe2005,
+Watanabe2011}.
+
+\begin{figure}[!hb]
+  \centering
+  \input{figs/xs_neutron}
+  \caption[Neutron cross sections on hydrogen and carbon]{%
+    Elastic n--p cross section~\cite{Workman2016} and n--$^{12}$C cross
+    sections~\cite{Watanabe2005, Watanabe2011, Shibata2002} from 1 to
+    \qty{200}{\MeV}: elastic, non-elastic, and production cross sections of
+    $\alpha$ particles, protons and deuterons.}
+  \label{fig:xs_neutron}
+\end{figure}
+
+\subsection{Recoil proton track imaging}
+\label{sec:rpti}
+
+Recoil proton track imaging (RPTI) measures the energy and direction of a fast
+neutron from the track of the proton it scatters elastically
+(\autoref{eq:recoil_proton}). The track is recorded through the scintillation
+light emitted along it: the image gives the event in space, and the fast
+scintillation signal gives its time~\cite{Hu2018}.
+
+The technique requires a hydrogen-rich material that acts both as the neutron
+converter and as the scintillator, such as an organic plastic scintillator
+(\autoref{sec:neutron_nucleus_int}), and an optical system that images the
+scintillation light emitted along the track. From the image we obtain the
+energy of the proton from its range (\autoref{eq:range}), its direction from
+the first segment of the track, and its sense of motion from the ionisation
+profile (\autoref{sec:energy_loss})~\cite{Hu2018b}.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{subfigure}[b]{0.45\textwidth}
+    \centering
+    \input{figs/rpti_single}
+    \caption{Single scattering}
+    \label{fig:rpti_single}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.45\textwidth}
+    \centering
+    \input{figs/rpti_double}
+    \caption{Double scattering}
+    \label{fig:rpti_double}
+  \end{subfigure}
+  \caption[Neutron reconstruction from single and double n--p scattering]{%
+    Kinematics of recoil proton track imaging; recoil protons
+    are drawn as solid lines, neutrons as dashed lines.
+    (\subref{fig:rpti_single})~If the source position is known, the neutron
+    direction is the line from the source to the vertex, and the neutron
+    energy follows from the proton energy $E_p$ and the angle $\theta$
+    (\autoref{eq:rpti_single}). The proton and the scattered neutron $n'$
+    leave at \ang{90}.
+    (\subref{fig:rpti_double})~If the source is unknown, a second scattering
+    at $V_2$ gives the direction of $n'$ as the line $V_1 V_2$. Its energy
+    $E_n^{(2)}$ follows from $E_p^{(2)}$ and $\theta_2$, and the energy and
+    direction of the incident neutron follow from the conservation of energy
+    and momentum at $V_1$ (\autoref{eq:rpti_double_E} and \autoref{eq:rpti_double_p}).}
+  \label{fig:rpti_scattering}
+\end{figure}
+
+If the position of the source is known, a single n--p scattering is
+enough~\cite{Hu2018b} (\autoref{fig:rpti_single}). The direction of the
+incident neutron is that of the line joining the source to the vertex, which is
+the low-ionisation end of the proton track, and $\theta$ is the angle between
+this line and the track. Inverting \autoref{eq:recoil_proton}, the neutron
+energy is
+\begin{equation}
+  E_n = \frac{E_p}{\cos^2\theta} ,
+  \label{eq:rpti_single}
+\end{equation}
+with $E_p$ obtained from the range. In the non-relativistic approximation and
+with $m_n \simeq m_p$, the conservation of momentum, $\vec{p}_n = \vec{p}_p +
+  \vec{p}_{n'}$, and of kinetic energy, $p_n^2 = p_p^2 + p_{n'}^2$, imply
+$\vec{p}_p \cdot \vec{p}_{n'} = 0$: the proton and the scattered neutron leave
+at \ang{90} to each other, and the neutron keeps the energy $E_n \sin^2\theta$.
+
+If the source is unknown, the reconstruction uses events in which the scattered
+neutron undergoes a second n--p scattering in the detector
+(\autoref{fig:rpti_double})~\cite{Marafini2017, Mitchell2021}. The line joining
+the two vertices gives the direction of the neutron between the collisions, and
+plays the role of the known source in the single scattering. With $\theta_2$
+the angle between this line and the second proton track,
+\autoref{eq:rpti_single} gives $E_n^{(2)} = E_p^{(2)}/\cos^2\theta_2$, and the
+conservation of energy at $V_1$ gives the energy of the incident neutron,
+\begin{equation}
+  E_n^{(1)} = E_p^{(1)} + \frac{E_p^{(2)}}{\cos^2\theta_2} .
+  \label{eq:rpti_double_E}
+\end{equation}
+Its direction follows from the conservation of momentum at $V_1$,
+\begin{equation}
+  \vec{p}_n^{\,(1)} = \vec{p}_p^{\,(1)} + \vec{p}_n^{\,(2)} ,
+  \label{eq:rpti_double_p}
+\end{equation}
+where $\vec{p}_p^{\,(1)}$ has the direction of the first proton track and
+$\vec{p}_n^{\,(2)}$ that of the line $V_1V_2$, and their magnitudes are $p =
+  \sqrt{2mE}$. Double scattering therefore measures the energy and the direction
+of each neutron without any knowledge of the source. In double-scatter cameras
+that do not image the proton tracks, the energy of the scattered neutron is
+obtained instead from its time of flight between the two vertices,
+$E_n^{(2)} = \frac{1}{2} m_n (d_{12}/t_{12})^2$, where $d_{12}$ is the distance
+$V_1V_2$ and $t_{12}$ the time between the two scatterings~\cite{Braverman2018}.
+In an imaging detector with fast timing the two measurements of $E_n^{(2)}$,
+from the second proton track and from the time of flight, are independent.
+
+The image also rejects the background from $\gamma$ rays, which interact in the
+scintillator mainly through Compton scattering: the recoil electrons have a low
+ionisation density and produce long, faint tracks, which are distinguished from
+the short, densely ionising proton tracks by their ionisation profile
+(\autoref{sec:energy_loss})~\cite{Musumarra2021}.
+
+The precision of the reconstruction is limited by several effects. The proton
+energy is only as precise as the measured range, so that the spatial resolution
+of the image sets the resolution on $E_p$. Short tracks, from low-energy
+protons, are heavily quenched (\autoref{sec:quenching}) and produce too little
+light to be reconstructed, which sets an energy threshold. Finally, the
+probability that a neutron scatters twice on hydrogen in the detector, with
+both protons reconstructed, is small, so that the double scattering method has
+a low efficiency; the low detection efficiency is indeed the main weakness of
+recoil proton track imaging \cite{Musumarra2021}.
+
+\section{Neutrino detection techniques}
 % \subsection{Neutrino as a weakly interacting particle}
 % \subsection{Neutrino oscillations and the evidence for mass}
 % \subsection{Neutrino–nucleus interaction processes}

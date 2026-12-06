@@ -1,0 +1,57 @@
+# latexindent configuration for the thesis
+# Usage (prints to stdout, does not modify the file):
+#   latexindent -l .latexindent.yaml chapters/ch1/ch1.tex
+# Indentation + paragraph wrapping at 80 columns (add -m):
+#   latexindent -m -l .latexindent.yaml chapters/ch1/ch1.tex
+# Overwrite in place only after checking the diff:
+#   latexindent -w -m -l .latexindent.yaml chapters/ch1/ch1.tex
+#   (creates ch1.bak0 and indent.log next to the file: delete or gitignore them)
+
+# two spaces, as in the existing text (no tabs)
+defaultIndent: "  "
+
+# trailing spaces (ch1.tex has ~50 lines ending with a space)
+removeTrailingWhitespace:
+  beforeProcessing: 1
+  afterProcessing: 1
+
+# do not indent the body of the document
+noAdditionalIndent:
+  document: 1
+  # keep continuation lines of \item aligned with \item, as in ch1.tex
+  item: 1
+  # inline commands whose argument spans two lines: no extra indent
+  textit: 1
+  textbf: 1
+  emph: 1
+
+# environments never touched (code, raw text)
+verbatimEnvironments:
+  verbatim: 1
+  lstlisting: 1
+  minted: 1
+  gnuplot: 1
+
+# align & in tables and multi-line equations
+lookForAlignDelims:
+  tabular: 1
+  align: 1
+  align*: 1
+
+# active only with the -m switch
+modifyLineBreaks:
+  textWrapOptions:
+    columns: 80
+    when: after
+    blocksFollow:
+      headings: 1
+      commentOnPreviousLine: 1
+      par: 1
+      blankLine: 1
+      verbatim: 1
+      other: \\\]|\\item(?:\h|\[)
+    blocksBeginWith:
+      A-Z: 1
+      a-z: 1
+      0-9: 1
+      other: \\(?:textit|textbf|emph|autoref|cite|qty|unit)

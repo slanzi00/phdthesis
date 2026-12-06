@@ -48,6 +48,14 @@
 \colorlet{plasticc}{blue!65!black}
 \colorlet{vuvc}{violet!75!black}
 \colorlet{csic}{green!45!black}
+% Neutron cross sections (chapters/ch1/figs/xs_neutron.tex); coloured hues
+% from a categorical palette checked for colour-vision deficiency.
+\definecolor{xsH}{HTML}{257DE0}      % n-p: blue
+\definecolor{xsCel}{HTML}{404040}    % n-12C elastic: dark grey
+\definecolor{xsCnonel}{HTML}{A6A6A6} % n-12C non-elastic: light grey
+\definecolor{xsalpha}{HTML}{F47230}  % alpha production: orange
+\definecolor{xsp}{HTML}{C94F8A}      % proton production: magenta
+\definecolor{xsd}{HTML}{00B894}      % deuteron production: aqua
 \tikzset{
   arr/.style   = {-{Stealth[length=2mm]}, line width=0.8pt},
   slow/.style  = {arr, dashed, gray!65},
@@ -81,7 +89,7 @@
 \numberwithin{equation}{section}
 
 \RequirePackage{titlesec}
-\titleformat{\chapter}[hang]{\LARGE \bfseries}{\thechapter\hsp\textcolor{gray75}{$|$}\hsp}{0pt}{\LARGE \scshape}
+\titleformat{\chapter}[hang]{\LARGE \bfseries \raggedright}{\thechapter\hsp\textcolor{gray75}{$|$}\hsp}{0pt}{\LARGE \scshape}
 
 \RequirePackage{fancyhdr}
 \pagestyle{fancy}

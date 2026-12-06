@@ -1,0 +1,28 @@
+% Single n-p scattering with known source position (schematic, not to scale).
+% Recoil-proton track imaging: the incident neutron direction is the line
+% source -> vertex; theta is the angle between it and the proton track, and
+% E_n = E_p / cos^2(theta) (eq:recoil_proton). Proton and scattered neutron
+% leave at 90 deg (non-relativistic, m_n = m_p).
+% Angles drawn: theta = 35 deg, scattered neutron at -55 deg.
+% Styles and colours (arr, lbl, plasticc): style.sty
+\begin{tikzpicture}[
+    ntr/.style = {arr, dashed, gray!70!black},
+    prt/.style = {arr, plasticc, line width=1.6pt},
+  ]
+  % source and vertex
+  \coordinate (S) at (0,0);
+  \coordinate (V) at (3,0);
+  \fill[gray!70!black] (S) circle (2.5pt);
+  \node[lbl, below] at (S) {source\\(known)};
+  % incident neutron and its extension
+  \draw[ntr] (S) -- (V) node[lbl, pos=0.4, above] {$n$, $E_n$};
+  \draw[gray!50, densely dotted] (V) -- ++(0:1.5);
+  % recoil proton and scattered neutron
+  \draw[prt] (V) -- ++(35:1.6) node[lbl, right, plasticc] {$p$, $E_p$};
+  \draw[ntr] (V) -- ++(-55:1.6) node[lbl, right] {$n'$};
+  \fill (V) circle (1.5pt);
+  % angles
+  \draw (V) ++(0:0.75) arc[start angle=0, end angle=35, radius=0.75];
+  \node[font=\small] at ($(V)+(17.5:1.0)$) {$\theta$};
+  \draw (V) ++(35:0.3) -- ++(-55:0.3) -- ++(-145:0.3);
+\end{tikzpicture}%
